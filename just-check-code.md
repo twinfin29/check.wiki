@@ -1,3 +1,5 @@
+================
+
 import com.azure.identity.DefaultAzureCredentialBuilder
 import com.azure.security.keyvault.secrets.SecretClientBuilder
 import com.azure.security.keyvault.secrets.models.KeyVaultSecret
@@ -23,3 +25,5 @@ object KeyVaultSecretRetrieval {
     println(s"The secret value for '$secretName' is: ${secret.getValue}")
   }
 }
+
+====================
