@@ -1,3 +1,3 @@
 z
 
-$(echo "$input" | sed 's/\(.*\)\..*$/\1./')
+$(echo "$input" | awk -F'.' 'BEGIN {OFS="."} {$NF=""; print $0"."}')
