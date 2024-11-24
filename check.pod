@@ -1,5 +1,1 @@
-azcopy login \
-    --service-principal \
-    --application-id "$CLIENT_ID" \
-    --tenant-id "$TENANT_ID" \
-    --client-secret "$CLIENT_SECRET"
+z
