@@ -1,8 +1,5 @@
-string="This is a test string"
-substring="test"
-
-if [[ $string == *"$substring"* ]]; then
-    echo "Substring found"
-else
-    echo "Substring not found"
-fi
+azcopy login \
+    --service-principal \
+    --application-id "$CLIENT_ID" \
+    --tenant-id "$TENANT_ID" \
+    --client-secret "$CLIENT_SECRET"
