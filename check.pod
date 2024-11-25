@@ -1,1 +1,1 @@
-./azcopy copy "https://<storage-account>.blob.core.windows.net/<container>/<blob>" "/local/path" --oauth-token "$TOKEN"
+z
