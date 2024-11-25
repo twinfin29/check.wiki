@@ -1,1 +1,1 @@
-TOKEN=$(az account get-access-token --resource https://storage.azure.com/ --query accessToken --output tsv)
+./azcopy copy "https://<storage-account>.blob.core.windows.net/<container>/<blob>" "/local/path" --oauth-token "$TOKEN"
