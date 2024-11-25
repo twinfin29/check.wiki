@@ -1,1 +1,1 @@
-z
+TOKEN=$(az account get-access-token --resource https://storage.azure.com/ --query accessToken --output tsv)
