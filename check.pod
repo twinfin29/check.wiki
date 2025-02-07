@@ -1,4 +1,7 @@
 kubectl get secrets -o go-template='{{range .items}}{{.metadata.name}}:{{range keys .data}} {{.}}{{"\n"}}{{end}}{{end}}'
 
 
-kubectl get secrets -o go-template='{{range .items}}{{.metadata.name}}:{{range $k, $v := .data}} {{$k}}{{"\n"}}{{end}}{{end}}'
+kubectl get secrets -o go-template='{{range .items}}{{.metadata.name}}:{{range $k, $v := .data}} {{$k}}{{"\n"}}{{end}}{{end}}'.   
+
+
+kubectl get secrets -o go-template='{{range .items}}{{if eq .type "Opaque"}}{{.metadata.name}}:{{range $k, $v := .data}} {{$k}}{{"\n"}}{{end}}{{end}}{{end}}'
