@@ -1,1 +1,1 @@
-kubectl get secret <secret-name> -o go-template='{{range $k, $v := .data}}{{printf "%s\n" $k}}{{end}}'
+kubectl get secrets -o go-template='{{range .items}}{{.metadata.name}}:{{range keys .data}} {{.}}{{"\n"}}{{end}}{{end}}'
